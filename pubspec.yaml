@@ -1,0 +1,16 @@
+name: toon_story
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+dependencies:
+  flutter: {sdk: flutter}
+  webview_flutter: ^4.13.0
+  webview_flutter_android: ^4.0.0
+  flutter_tts: ^4.2.5
+  path_provider: ^2.1.6
+  file_selector: ^1.0.3
+  gal: ^2.3.0
+flutter:
+  uses-material-design: true
+  assets: [assets/engine/, assets/engine/core/, assets/engine/fonts/, assets/logo.png]

@@ -1,0 +1,3 @@
+Bangla-Regular.ttf / Bangla-Bold.ttf are GNU FreeSans / FreeSans Bold (GNU FreeFont, GPLv3 or later with the font-embedding exception:
+documents and videos made with the font may be distributed freely). Source: https://www.gnu.org/software/freefont/
+Replace them with any Bengali (or Hindi) font you like, e.g. Hind Siliguri, Noto Sans Bengali, keeping the same file names.

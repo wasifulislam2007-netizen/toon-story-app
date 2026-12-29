@@ -1,0 +1,183 @@
+{
+ "title": "ঝালমুড়ির দাম",
+ "lang": "bn",
+ "lines": [
+  {
+   "text": "বিকেলে করিম চাচার ঝালমুড়ির দোকানে এলেন রহিম সাহেব।",
+   "bg": "jhalmuri",
+   "cast": [
+    {
+     "id": "rahim",
+     "who": "man",
+     "x": 180
+    },
+    {
+     "id": "karim",
+     "who": "oldman",
+     "x": 540
+    },
+    {
+     "id": "mina",
+     "who": "girl",
+     "x": 930
+    }
+   ]
+  },
+  {
+   "text": "রহিম সাহেব বললেন,",
+   "bg": "jhalmuri",
+   "cast": [
+    {
+     "id": "rahim",
+     "who": "man",
+     "x": 180
+    },
+    {
+     "id": "karim",
+     "who": "oldman",
+     "x": 540
+    },
+    {
+     "id": "mina",
+     "who": "girl",
+     "x": 930
+    }
+   ],
+   "focus": "rahim"
+  },
+  {
+   "text": "চাচা, দুই টাকার ঝাল বেশি দিয়ে ঝালমুড়ি দিন তো!",
+   "bg": "jhalmuri",
+   "cast": [
+    {
+     "id": "rahim",
+     "who": "man",
+     "x": 180
+    },
+    {
+     "id": "karim",
+     "who": "oldman",
+     "x": 540
+    },
+    {
+     "id": "mina",
+     "who": "girl",
+     "x": 930
+    }
+   ],
+   "speaker": "rahim",
+   "emotion": "happy"
+  },
+  {
+   "text": "মিনা বলল,",
+   "bg": "jhalmuri",
+   "cast": [
+    {
+     "id": "rahim",
+     "who": "man",
+     "x": 180
+    },
+    {
+     "id": "karim",
+     "who": "oldman",
+     "x": 540
+    },
+    {
+     "id": "mina",
+     "who": "girl",
+     "x": 930
+    }
+   ],
+   "focus": "mina"
+  },
+  {
+   "text": "চাচা, আমার মুড়িতে ঝাল একদম দেবেন না!",
+   "bg": "jhalmuri",
+   "cast": [
+    {
+     "id": "rahim",
+     "who": "man",
+     "x": 180
+    },
+    {
+     "id": "karim",
+     "who": "oldman",
+     "x": 540
+    },
+    {
+     "id": "mina",
+     "who": "girl",
+     "x": 930
+    }
+   ],
+   "speaker": "mina",
+   "emotion": "worry"
+  },
+  {
+   "text": "করিম চাচা হেসে বললেন,",
+   "bg": "jhalmuri",
+   "cast": [
+    {
+     "id": "rahim",
+     "who": "man",
+     "x": 180
+    },
+    {
+     "id": "karim",
+     "who": "oldman",
+     "x": 540
+    },
+    {
+     "id": "mina",
+     "who": "girl",
+     "x": 930
+    }
+   ],
+   "focus": "karim"
+  },
+  {
+   "text": "আচ্ছা মা, দুজনেরটা আলাদা করে বানিয়ে দিচ্ছি।",
+   "bg": "jhalmuri",
+   "cast": [
+    {
+     "id": "rahim",
+     "who": "man",
+     "x": 180
+    },
+    {
+     "id": "karim",
+     "who": "oldman",
+     "x": 540
+    },
+    {
+     "id": "mina",
+     "who": "girl",
+     "x": 930
+    }
+   ],
+   "speaker": "karim",
+   "emotion": "laugh"
+  },
+  {
+   "text": "তারপর রহিম সাহেব আর মিনা বেড়াতে গেলেন সমুদ্রের ধারে।",
+   "bg": "beach",
+   "cast": [
+    {
+     "id": "rahim",
+     "who": "man",
+     "x": 180
+    },
+    {
+     "id": "karim",
+     "who": "oldman",
+     "x": 540
+    },
+    {
+     "id": "mina",
+     "who": "girl",
+     "x": 930
+    }
+   ]
+  }
+ ]
+}
