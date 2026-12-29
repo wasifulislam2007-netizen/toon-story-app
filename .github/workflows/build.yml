@@ -28,6 +28,7 @@ jobs:
             unzip -q "$zip"
             cp -r toon_story "$RUNNER_TEMP/src"
             cd toon_story
+            sed -i -E 's/loopbackIPv[0-9]+/loopbackIPv4/g' lib/main.dart
             flutter create --platforms=android --org com.toonstory --project-name toon_story .
             rm -f test/widget_test.dart
             flutter pub get
