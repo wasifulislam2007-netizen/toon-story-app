@@ -2,7 +2,8 @@ name: Build APK
 on:
   workflow_dispatch:
   push:
-    paths: ['*.zip']
+    branches: [main]
+    paths: ['*.zip', '.github/workflows/build.yml']
 permissions:
   contents: write
 jobs:
@@ -19,14 +20,42 @@ jobs:
           channel: stable
           flutter-version: '3.47.7'
       - name: Build
+        shell: bash
         run: |
-          unzip -q "$(ls *.zip | head -1)"
-          cd toon_story
-          flutter create --platforms=android --org com.toonstory --project-name toon_story .
-          rm -f test/widget_test.dart
-          flutter pub get
-          flutter build apk --release
+          {
+            zip="$(ls app_v*.zip | sort -V | tail -1)"
+            echo "Building $zip"
+            unzip -q "$zip"
+            cp -r toon_story "$RUNNER_TEMP/src"
+            cd toon_story
+            flutter create --platforms=android --org com.toonstory --project-name toon_story .
+            rm -f test/widget_test.dart
+            flutter pub get
+            flutter build apk --release
+          } 2>&1 | tee build.log
       - name: Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release create build-${{ github.run_number }} toon_story/build/app/outputs/flutter-apk/app-release.apk --title "Toon Story ${{ github.run_number }}" --notes "APK"
+      - name: Save error log and source
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo '```'
+            grep -nE 'Error|error:|^e: |What went wrong|Exception|No such file' build.log | head -n 60 || true
+            echo '----- tail -----'
+            tail -c 6000 build.log || true
+            echo '```'
+          } > notes.md
+          gh release create log-${{ github.run_number }} --prerelease --title "Build ${{ github.run_number }} error log" --notes-file notes.md
+          [ -d "$RUNNER_TEMP/src" ] || exit 0
+          git config user.name build-bot
+          git config user.email build-bot@users.noreply.github.com
+          git switch --orphan debug-src
+          rm -rf ./*
+          cp -r "$RUNNER_TEMP/src/." .
+          git add -A
+          git commit -m "Source of failed build ${{ github.run_number }}"
+          git push -f origin debug-src
